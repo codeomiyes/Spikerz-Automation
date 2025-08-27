@@ -1,0 +1,259 @@
+{
+  "cookies": [
+    {
+      "name": "mp_4560ab890ab2b316cb4a86564a122eb3_mixpanel",
+      "value": "%7B%22distinct_id%22%3A%22ed2263ca-9e2e-45b1-af86-b96774259c74%22%2C%22%24device_id%22%3A%2208de1fcc-4ab7-4bb8-a671-e7a8890452cc%22%2C%22%24initial_referrer%22%3A%22%24direct%22%2C%22%24initial_referring_domain%22%3A%22%24direct%22%2C%22__mps%22%3A%7B%7D%2C%22__mpso%22%3A%7B%7D%2C%22__mpus%22%3A%7B%7D%2C%22__mpa%22%3A%7B%7D%2C%22__mpu%22%3A%7B%7D%2C%22__mpr%22%3A%5B%5D%2C%22__mpap%22%3A%5B%5D%2C%22%24user_id%22%3A%22ed2263ca-9e2e-45b1-af86-b96774259c74%22%7D",
+      "domain": ".spikerz.com",
+      "path": "/",
+      "expires": 1787825154,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1781460030.1756289153",
+      "domain": ".spikerz.com",
+      "path": "/",
+      "expires": 1790849153.691774,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_hjSessionUser_2738424",
+      "value": "eyJpZCI6IjIxMWU2MzUzLWUxZWEtNWJlNS05MmRkLWFhZjBhZmNlN2I0MSIsImNyZWF0ZWQiOjE3NTYyODkxNTMyNDQsImV4aXN0aW5nIjp0cnVlfQ==",
+      "domain": ".spikerz.com",
+      "path": "/",
+      "expires": 1787825153,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hjSession_2738424",
+      "value": "eyJpZCI6IjNlZjExMjlhLWE4ZTAtNGY2NS1hM2MzLTMyMDQ0ZmIxMjkyMSIsImMiOjE3NTYyODkxNTMyNjcsInMiOjEsInIiOjEsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MH0=",
+      "domain": ".spikerz.com",
+      "path": "/",
+      "expires": 1756290953,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hjHasCachedUserAttributes",
+      "value": "true",
+      "domain": "demo.spikerz.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hjUserAttributesHash",
+      "value": "84bd978b865990c8fa699bcdc12a0aca",
+      "domain": "demo.spikerz.com",
+      "path": "/",
+      "expires": 1756289274,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "preview-overview",
+      "value": "true",
+      "domain": "demo.spikerz.com",
+      "path": "/",
+      "expires": 1790849153,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "mw9_d38QLLT1fMrl6lv0nYvZBeKtE_vpkKOpxuWDsuY-1756289154-1.0.1.1-tiDFy2j2sbDsyPSgYQ3F.4Fu_gHGU_GnN6IRBieL_6DrQo_gN5DK.SBMcngTwoFYPqilM.6aUG0BgAVwSf9iAKLwSv.5tpZQFH6PZXHv78c",
+      "domain": ".hubspot.com",
+      "path": "/",
+      "expires": 1756290954.078613,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_cfuvid",
+      "value": "8AYj3vAAsc9356eeEjsfArWlr0EzbcmyFYqKbUwfWKo-1756289154407-0.0.1.1-604800000",
+      "domain": ".hubspot.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_rdt_uuid",
+      "value": "1756289154163.76f80e80-cd33-4324-aac9-36f216865231",
+      "domain": ".spikerz.com",
+      "path": "/",
+      "expires": 1764065154,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1756289154263.913522288783906220",
+      "domain": ".spikerz.com",
+      "path": "/",
+      "expires": 1764065154,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_123456789",
+      "value": "GS2.1.s1756289153$o1$g1$t1756289154$j59$l0$h0",
+      "domain": ".spikerz.com",
+      "path": "/",
+      "expires": 1790849154.351357,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.1610709244.1756289153.1958265126.1756289155.1756289154",
+      "domain": ".spikerz.com",
+      "path": "/",
+      "expires": 1764065153,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_uetsid",
+      "value": "6b61e9d0832d11f0b7b10342898f91d2",
+      "domain": ".spikerz.com",
+      "path": "/",
+      "expires": 1756375554,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_uetvid",
+      "value": "6b620e20832d11f0a5bd496163a3a547",
+      "domain": ".spikerz.com",
+      "path": "/",
+      "expires": 1789985154,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "mp_91548d178ee30cbb5d5b709d84ae82b0_mixpanel",
+      "value": "%7B%22distinct_id%22%3A%22%24device%3A140362b7-8ccd-4262-a5c1-f6b775d1b1da%22%2C%22%24device_id%22%3A%22140362b7-8ccd-4262-a5c1-f6b775d1b1da%22%2C%22%24initial_referrer%22%3A%22%24direct%22%2C%22%24initial_referring_domain%22%3A%22%24direct%22%2C%22__mps%22%3A%7B%7D%2C%22__mpso%22%3A%7B%22%24initial_referrer%22%3A%22%24direct%22%2C%22%24initial_referring_domain%22%3A%22%24direct%22%7D%2C%22__mpus%22%3A%7B%7D%2C%22__mpa%22%3A%7B%7D%2C%22__mpu%22%3A%7B%7D%2C%22__mpr%22%3A%5B%5D%2C%22__mpap%22%3A%5B%5D%7D",
+      "domain": ".spikerz.com",
+      "path": "/",
+      "expires": 1787825154,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "3F665B30324E60F728364D653353610F",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1789985155.846595,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_REM9NVWS6F",
+      "value": "GS2.1.s1756289153$o1$g1$t1756289155$j58$l0$h0",
+      "domain": ".spikerz.com",
+      "path": "/",
+      "expires": 1790849155.349789,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://demo.spikerz.com",
+      "localStorage": [
+        {
+          "name": "__mpq_4560ab890ab2b316cb4a86564a122eb3_pp",
+          "value": "[{\"id\":\"0wxerztsh3wwqydy\",\"flushAfter\":1756289162918,\"payload\":{\"$set_once\":{\"$initial_referrer\":\"$direct\",\"$initial_referring_domain\":\"$direct\"},\"$token\":\"4560ab890ab2b316cb4a86564a122eb3\",\"$distinct_id\":\"ed2263ca-9e2e-45b1-af86-b96774259c74\",\"$device_id\":\"08de1fcc-4ab7-4bb8-a671-e7a8890452cc\",\"$user_id\":\"ed2263ca-9e2e-45b1-af86-b96774259c74\"}}]"
+        },
+        {
+          "name": "_uetvid_exp",
+          "value": "Mon, 21 Sep 2026 10:05:54 GMT"
+        },
+        {
+          "name": "__mpq_4560ab890ab2b316cb4a86564a122eb3_ev",
+          "value": "[{\"id\":\"poj8zti8akebndw9\",\"flushAfter\":1756289161873,\"payload\":{\"event\":\"$mp_web_page_view\",\"properties\":{\"$os\":\"Mac OS X\",\"$browser\":\"Chrome\",\"$current_url\":\"https://demo.spikerz.com/\",\"$browser_version\":140,\"$screen_height\":720,\"$screen_width\":1280,\"mp_lib\":\"web\",\"$lib_version\":\"2.67.0\",\"$insert_id\":\"n73pvd37yajo7r15\",\"time\":1756289151.871,\"distinct_id\":\"$device:08de1fcc-4ab7-4bb8-a671-e7a8890452cc\",\"$device_id\":\"08de1fcc-4ab7-4bb8-a671-e7a8890452cc\",\"$initial_referrer\":\"$direct\",\"$initial_referring_domain\":\"$direct\",\"current_page_title\":\"Spikerz | #1 Social Media Protection Service\",\"current_domain\":\"demo.spikerz.com\",\"current_url_path\":\"/\",\"current_url_protocol\":\"https:\",\"$mp_autocapture\":true,\"token\":\"4560ab890ab2b316cb4a86564a122eb3\"}}},{\"id\":\"srhse1x0xq1wkq76\",\"flushAfter\":1756289162891,\"payload\":{\"event\":\"$mp_web_page_view\",\"properties\":{\"$os\":\"Mac OS X\",\"$browser\":\"Chrome\",\"$current_url\":\"https://demo.spikerz.com/overview\",\"$browser_version\":140,\"$screen_height\":720,\"$screen_width\":1280,\"mp_lib\":\"web\",\"$lib_version\":\"2.67.0\",\"$insert_id\":\"ogln1t26il13ciqn\",\"time\":1756289152.891,\"distinct_id\":\"$device:08de1fcc-4ab7-4bb8-a671-e7a8890452cc\",\"$device_id\":\"08de1fcc-4ab7-4bb8-a671-e7a8890452cc\",\"$initial_referrer\":\"$direct\",\"$initial_referring_domain\":\"$direct\",\"current_page_title\":\"Spikerz | #1 Social Media Protection Service\",\"current_domain\":\"demo.spikerz.com\",\"current_url_path\":\"/overview\",\"current_url_protocol\":\"https:\",\"$mp_autocapture\":true,\"token\":\"4560ab890ab2b316cb4a86564a122eb3\"}}},{\"id\":\"n23inbo9nk9hx109\",\"flushAfter\":1756289162920,\"payload\":{\"event\":\"$identify\",\"properties\":{\"$os\":\"Mac OS X\",\"$browser\":\"Chrome\",\"$current_url\":\"https://demo.spikerz.com/overview\",\"$browser_version\":140,\"$screen_height\":720,\"$screen_width\":1280,\"mp_lib\":\"web\",\"$lib_version\":\"2.67.0\",\"$insert_id\":\"2qxwczrxwy4fn289\",\"time\":1756289152.92,\"distinct_id\":\"ed2263ca-9e2e-45b1-af86-b96774259c74\",\"$device_id\":\"08de1fcc-4ab7-4bb8-a671-e7a8890452cc\",\"$initial_referrer\":\"$direct\",\"$initial_referring_domain\":\"$direct\",\"$user_id\":\"ed2263ca-9e2e-45b1-af86-b96774259c74\",\"$anon_distinct_id\":\"$device:08de1fcc-4ab7-4bb8-a671-e7a8890452cc\",\"token\":\"4560ab890ab2b316cb4a86564a122eb3\"}}},{\"id\":\"5he5bskhx0nnxywr\",\"flushAfter\":1756289164313,\"payload\":{\"event\":\"$mp_web_page_view\",\"properties\":{\"$os\":\"Mac OS X\",\"$browser\":\"Chrome\",\"$current_url\":\"https://demo.spikerz.com/overview?workspaceId=1\",\"$browser_version\":140,\"$screen_height\":720,\"$screen_width\":1280,\"mp_lib\":\"web\",\"$lib_version\":\"2.67.0\",\"$insert_id\":\"4z9fo08ey69bpmr2\",\"time\":1756289154.312,\"distinct_id\":\"ed2263ca-9e2e-45b1-af86-b96774259c74\",\"$device_id\":\"08de1fcc-4ab7-4bb8-a671-e7a8890452cc\",\"$initial_referrer\":\"$direct\",\"$initial_referring_domain\":\"$direct\",\"$user_id\":\"ed2263ca-9e2e-45b1-af86-b96774259c74\",\"current_page_title\":\"Spikerz | #1 Social Media Protection Service\",\"current_domain\":\"demo.spikerz.com\",\"current_url_path\":\"/overview\",\"current_url_protocol\":\"https:\",\"current_url_search\":\"?workspaceId=1\",\"$mp_autocapture\":true,\"token\":\"4560ab890ab2b316cb4a86564a122eb3\"}}}]"
+        },
+        {
+          "name": "topicsLastReferenceTime",
+          "value": "1756289154346"
+        },
+        {
+          "name": "is-dark",
+          "value": "null"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"creationTimeMs\":1756289153060},\"expires\":1764065153060}}"
+        },
+        {
+          "name": "_uetsid",
+          "value": "6b61e9d0832d11f0b7b10342898f91d2"
+        },
+        {
+          "name": "app-version",
+          "value": "2.2.366"
+        },
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1756289154244"
+        },
+        {
+          "name": "__mpq_91548d178ee30cbb5d5b709d84ae82b0_ev",
+          "value": "[{\"id\":\"9yf1lmnc1lp7phf2\",\"flushAfter\":1756289164734,\"payload\":{\"event\":\"$mp_web_page_view\",\"properties\":{\"$os\":\"Mac OS X\",\"$browser\":\"Chrome\",\"$current_url\":\"https://demo.spikerz.com/overview?workspaceId=1\",\"$browser_version\":140,\"$screen_height\":720,\"$screen_width\":1280,\"mp_lib\":\"web\",\"$lib_version\":\"2.69.0\",\"$insert_id\":\"o7e8jddsm9onfve2\",\"time\":1756289154.733,\"mp_loader\":\"gtm\",\"distinct_id\":\"$device:140362b7-8ccd-4262-a5c1-f6b775d1b1da\",\"$device_id\":\"140362b7-8ccd-4262-a5c1-f6b775d1b1da\",\"$initial_referrer\":\"$direct\",\"$initial_referring_domain\":\"$direct\",\"current_page_title\":\"Spikerz | #1 Social Media Protection Service\",\"current_domain\":\"demo.spikerz.com\",\"current_url_path\":\"/overview\",\"current_url_protocol\":\"https:\",\"current_url_search\":\"?workspaceId=1\",\"token\":\"91548d178ee30cbb5d5b709d84ae82b0\"}}}]"
+        },
+        {
+          "name": "wistia",
+          "value": "{\"__distillery\":\"1756289_0ee1a0f8-3169-4a3e-b37c-fb97701d422f-27aab8a37-8c459549a349-b846\",\"accounts_loaded\":{\"wistia-production_1874476\":1756289153971},\"medias_loaded\":{\"5sy184whhj\":1756289153901,\"v1dnmb8zrf\":1756289153928,\"w3g1lcmha3\":1756289153955,\"kj43p1nvn6\":1756289153971}}"
+        },
+        {
+          "name": "profile",
+          "value": "{\"id\":\"ed2263ca-9e2e-45b1-af86-b96774259c74\",\"idToken\":\"abcd\",\"isPaid\":true,\"username\":\"Ellesse\",\"name\":\"Ellesse\",\"email\":\"info@ellesse.com\",\"photoUrl\":\"https://static-assets.spikerz.com/demo/e1.jpg\",\"phoneNumber\":\"544588123\",\"phonePrefix\":\"972\",\"refreshToken\":\"abcd\",\"timestamp\":1831987475000,\"creationTime\":1831987475000,\"lastSignInTime\":1831987475000}"
+        },
+        {
+          "name": "_hjUserAttributes",
+          "value": "eyJhdHRyaWJ1dGVzIjp7ImVtYWlsIjoiaW5mb0BlbGxlc3NlLmNvbSIsInVzZXJuYW1lIjoiRWxsZXNzZSJ9LCJ1c2VySWQiOiJlZDIyNjNjYS05ZTJlLTQ1YjEtYWY4Ni1iOTY3NzQyNTljNzQifQ=="
+        },
+        {
+          "name": "_uetsid_exp",
+          "value": "Thu, 28 Aug 2025 10:05:54 GMT"
+        },
+        {
+          "name": "_uetvid",
+          "value": "6b620e20832d11f0a5bd496163a3a547"
+        },
+        {
+          "name": "lastExternalReferrer",
+          "value": "empty"
+        },
+        {
+          "name": "demo_profile_id",
+          "value": "\"ed2263ca-9e2e-45b1-af86-b96774259c74\""
+        }
+      ]
+    }
+  ]
+}

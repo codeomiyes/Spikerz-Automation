@@ -1,0 +1,69 @@
+version: '3.8'
+
+services:
+  spikerz-automation:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+    container_name: spikerz-automation
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - CYPRESS_ENVIRONMENT=demo
+      - DISPLAY=:99
+    volumes:
+      # Mount results directory for persistence
+      - ./automation-results:/app/automation-results
+      - ./logs:/app/logs
+      # Mount Cypress cache for faster subsequent runs
+      - cypress-cache:/app/.cypress
+    networks:
+      - automation-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    # Security options
+    security_opt:
+      - no-new-privileges:true
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 4G
+        reservations:
+          cpus: '1.0'
+          memory: 2G
+
+  # Optional: Add a reverse proxy for production
+  nginx:
+    image: nginx:alpine
+    container_name: spikerz-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - spikerz-automation
+    networks:
+      - automation-network
+    restart: unless-stopped
+    profiles:
+      - production
+
+volumes:
+  cypress-cache:
+    driver: local
+
+networks:
+  automation-network:
+    driver: bridge

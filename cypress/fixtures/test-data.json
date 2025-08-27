@@ -1,0 +1,61 @@
+{
+  "credentials": {
+    "demo": {
+      "username": "me",
+      "password": "SmipMe123456"
+    },
+    "staging": {
+      "username": "staging-user",
+      "password": "staging-password"
+    }
+  },
+  "urls": {
+    "demo": {
+      "base": "https://demo.spikerz.com",
+      "socialConnect": "https://demo.spikerz.com/social-connect/"
+    },
+    "staging": {
+      "base": "https://staging.spikerz.com",
+      "socialConnect": "https://staging.spikerz.com/social-connect/"
+    }
+  },
+  "selectors": {
+    "login": {
+      "usernameField": "input[name='username'], input[type='text'], #username",
+      "passwordField": "input[name='password'], input[type='password'], #password",
+      "loginButton": "button[type='submit'], input[type='submit'], .login-btn"
+    },
+    "socialConnect": {
+      "youtubeButton": "button:contains('YouTube'), .youtube-btn, [data-testid='youtube-connect']",
+      "facebookButton": "button:contains('Facebook'), .facebook-btn",
+      "twitterButton": "button:contains('Twitter'), .twitter-btn",
+      "instagramButton": "button:contains('Instagram'), .instagram-btn"
+    },
+    "oauth": {
+      "googleEmail": "input[type='email'], #identifierId",
+      "googlePassword": "input[type='password']",
+      "nextButton": "#identifierNext, button:contains('Next')",
+      "continueButton": "button:contains('Continue'), button:contains('Allow')",
+      "permissionCheckboxes": "input[type='checkbox']"
+    }
+  },
+  "timeouts": {
+    "short": 5000,
+    "medium": 15000,
+    "long": 30000,
+    "oauth": 45000
+  },
+  "testData": {
+    "socialProviders": ["youtube", "facebook", "twitter", "instagram"],
+    "permissions": [
+      "View your YouTube account",
+      "Manage your YouTube account",
+      "View your YouTube analytics"
+    ],
+    "expectedMessages": {
+      "loginSuccess": "Welcome",
+      "connectionSuccess": "Successfully connected",
+      "connectionError": "Connection failed"
+    }
+  }
+}
